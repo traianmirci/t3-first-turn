@@ -1,0 +1,99 @@
+{
+  "plain": {
+    "bytes": 5,
+    "sha256": "a80897215bfeca30c04e7796c593f66024daf5a1d18107671fd6f759cfa8ddd8",
+    "tokens": 26
+  },
+  "cases": [
+    {
+      "state": {
+        "interactionMode": "default",
+        "hasT3Mcp": true,
+        "hasDeviceTools": false,
+        "hasBrowserTools": false
+      },
+      "input": {
+        "bytes": 6742,
+        "sha256": "9318d8d3e1588db05360773729ae6f5c405ecc9a6f4f51c6cd60850e6483eaf8",
+        "tokens": 1686
+      },
+      "chat": {
+        "bytes": 904,
+        "sha256": "814d96720d64d5d11cf8a63e7733b6e883ef82117367eb6079b042035a3918f5",
+        "tokens": 244
+      }
+    },
+    {
+      "state": {
+        "interactionMode": "default",
+        "hasT3Mcp": true,
+        "hasDeviceTools": false,
+        "hasBrowserTools": true
+      },
+      "input": {
+        "bytes": 7127,
+        "sha256": "9020d2bb9b7f1a856fc30d662396318c92c7e313a48eea9412e71527e7c1d697",
+        "tokens": 1773
+      },
+      "chat": {
+        "bytes": 904,
+        "sha256": "814d96720d64d5d11cf8a63e7733b6e883ef82117367eb6079b042035a3918f5",
+        "tokens": 244
+      }
+    },
+    {
+      "state": {
+        "interactionMode": "default",
+        "hasT3Mcp": true,
+        "hasDeviceTools": true,
+        "hasBrowserTools": false
+      },
+      "input": {
+        "bytes": 8496,
+        "sha256": "820ca29b880eb721e7e6df30ede82d7cd9215c1adff39442696dd4ded50e9fff",
+        "tokens": 2104
+      },
+      "chat": {
+        "bytes": 904,
+        "sha256": "814d96720d64d5d11cf8a63e7733b6e883ef82117367eb6079b042035a3918f5",
+        "tokens": 244
+      }
+    },
+    {
+      "state": {
+        "interactionMode": "default",
+        "hasT3Mcp": true,
+        "hasDeviceTools": true,
+        "hasBrowserTools": true
+      },
+      "input": {
+        "bytes": 8881,
+        "sha256": "e6da54c7dd7f3debec587776f3d53504e94cdda9f9eb0c3bf05ef8e3102234ed",
+        "tokens": 2191
+      },
+      "chat": {
+        "bytes": 904,
+        "sha256": "814d96720d64d5d11cf8a63e7733b6e883ef82117367eb6079b042035a3918f5",
+        "tokens": 244
+      }
+    },
+    {
+      "state": {
+        "interactionMode": "default",
+        "hasT3Mcp": false,
+        "hasDeviceTools": false,
+        "hasBrowserTools": false
+      },
+      "input": {
+        "bytes": 2020,
+        "sha256": "d43abf48bd5664fcf3de54fbb0e80cb90b6c26c510c56a87f2f6479f9e483384",
+        "tokens": 515
+      },
+      "chat": {
+        "bytes": 2020,
+        "sha256": "d43abf48bd5664fcf3de54fbb0e80cb90b6c26c510c56a87f2f6479f9e483384",
+        "tokens": 515
+      }
+    }
+  ]
+}
